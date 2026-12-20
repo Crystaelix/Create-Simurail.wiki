@@ -9,69 +9,75 @@
 
 ## Functions
 
-| Name                                                                           | Description                                               |
-| -                                                                              | -                                                         |
-| [isPhysicsEnabled](#pb_isPhysicsEnabled)                                       | Gets whether physics behavior is enabled.                 |
-| [setPhysicsEnabled](#pb_setPhysicsEnabled)                                     | Sets whether physics behavior is enabled.                 |
-| [allowsYawOffset](#pb_allowsYawOffset)                                         | Gets whether yaw offset is allowed.                       |
-| [setAllowYawOffset](#pb_setAllowYawOffset)                                     | Sets whether yaw offset is allowed.                       |
-| [allowsPitchOffset](#pb_allowsPitchOffset)                                     | Gets whether pitch offset is allowed.                     |
-| [setAllowPitchOffset](#pb_setAllowPitchOffset)                                 | Sets whether pitch offset is allowed.                     |
-| [allowsVerticalOffset](#pb_allowsVerticalOffset)                               | Gets whether vertical offset is allowed.                  |
-| [setAllowVerticalOffset](#pb_setAllowVerticalOffset)                           | Sets whether vertical offset is allowed.                  |
-| [allowsLateralOffset](#pb_allowsLateralOffset)                                 | Gets whether lateral offset is allowed.                   |
-| [setAllowLateralOffset](#pb_setAllowLateralOffset)                             | Sets whether lateral offset is allowed.                   |
-| [allowsVerticalMovement](#pb_allowsVerticalMovement)                           | Gets whether vertical movement is allowed.                |
-| [setAllowVerticalMovement](#pb_setAllowVerticalMovement)                       | Sets whether vertical movement is allowed.                |
-| [getAxleOffset](#pb_getAxleOffset)                                             | Gets the vertical axle offset.                            |
-| [setAxleOffset](#pb_setAxleOffset)                                             | Sets the vertical axle offset.                            |
-| [getMaxStress](#pb_getMaxStress)                                               | Gets the maximum stress impact.                           |
-| [setMaxStress](#pb_setMaxStress)                                               | Sets the maximum stress impact.                           |
-| [getTiltStrength](#pb_getTiltStrength)                                         | Gets the tilt strength.                                   |
-| [setTiltStrength](#pb_setTiltStrength)                                         | Sets the tilt strength.                                   |
-| [getProbeDistance](#pb_getProbeDistance)                                       | Gets the probe distance.                                  |
-| [setProbeDistance](#pb_setProbeDistance)                                       | Sets the probe distance.                                  |
-| [getControlMode](#pb_getControlMode)                                           | Gets the redstone control mode.                           |
-| [setControlMode](#pb_setControlMode)                                           | Sets the redstone control mode.                           |
-| [getBrakeStrength](#pb_getBrakeStrength)                                       | Gets the brake strength.                                  |
-| [getGroupBrakeStrength](#pb_getGroupBrakeStrength)                             | Gets the brake strength of the bogie group.               |
-| [hasBrakeStrengthOverride](#pb_hasBrakeStrengthOverride)                       | Gets whether a brake strength override is set.            |
-| [setBrakeStrengthOverride](#pb_setBrakeStrengthOverride)                       | Sets the brake strength override.                         |
-| [disableBrakeStrengthOverride](#pb_disableBrakeStrengthOverride)               | Disables the brake strength override.                     |
-| [getSteerValue](#pb_getSteerValue)                                             | Gets the steer value.                                     |
-| [getGroupSteerValue](#pb_getGroupSteerValue)                                   | Gets the steer value of the bogie group.                  |
-| [hasSteerValueOverride](#pb_hasSteerValueOverride)                             | Gets whether a steer value override is set.               |
-| [setSteerValueOverride](#pb_setSteerValueOverride)                             | Sets the steer value override.                            |
-| [disableSteerValueOverride](#pb_disableSteerValueOverride)                     | Disables the steer value override.                        |
-| [getStressMultiplier](#pb_getStressMultiplier)                                 | Gets the stress multiplier.                               |
-| [hasStressMultiplierOverride](#pb_hasStressMultiplierOverride)                 | Gets whether a stress multiplier override is set.         |
-| [setStressMultiplierOverride](#pb_setStressMultiplierOverride)                 | Sets the stress multiplier override.                      |
-| [disableStressMultiplierOverride](#pb_disableStressMultiplierOverride)         | Disables the stress multiplier override.                  |
-| [hasTrack](#pb_hasTrack)                                                       | Gets whether a track is present.                          |
-| [isDerailed](#pb_isDerailed)                                                   | Gets whether a track is absent.                           |
-| [getLateralCurvature](#pb_getLateralCurvature)                                 | Gets the unsigned lateral curvature of the track.         |
-| [getVerticalCurvature](#pb_getVerticalCurvature)                               | Gets the signed vertical curvature of the track.          |
-| [getTrackPos](#pb_getTrackPos)                                                 | Gets the track position.                                  |
-| [getTrackDir](#pb_getTrackDir)                                                 | Gets the track direction.                                 |
-| [getTrackVert](#pb_getTrackVert)                                               | Gets the track normal.                                    |
-| [getProbeStationDistance](#pb_getProbeStationDistance)                         | Gets the probed station distance.                         |
-| [getProbeStationName](#pb_getProbeStationName)                                 | Gets the probed station name.                             |
-| [getProbeStationId](#pb_getProbeStationId)                                     | Gets the probed station UUID.                             |
-| [getProbeStationPos](#pb_getProbeStationPos)                                   | Gets the probed station track position.                   |
-| [getProbeStationBlockPos](#pb_getProbeStationBlockPos)                         | Gets the probed station block position.                   |
-| [getProbeStationPowered](#pb_getProbeStationPowered)                           | Gets whether the probed station is powered.               |
-| [getProbeSignalDistance](#pb_getProbeSignalDistance)                           | Gets the probed signal distance.                          |
-| [getProbeSignalNames](#pb_getProbeSignalNames)                                 | Gets the probed signal names.                             |
-| [getProbeSignalPos](#pb_getProbeSignalPos)                                     | Gets the probed signal track position.                    |
-| [getProbeSignalAligned](#pb_getProbeSignalAligned)                             | Gets whether the probed signal is aligned.                |
-| [getProbeSignalBidirectional](#pb_getProbeSignalBidirectional)                 | Gets whether the probed signal is bidirectional.          |
-| [getProbeOccupiedSignalDistance](#pb_getProbeOccupiedSignalDistance)           | Gets the probed occupied signal distance.                 |
-| [getProbeOccupiedSignalNames](#pb_getProbeOccupiedSignalNames)                 | Gets the probed occupied signal names.                    |
-| [getProbeOccupiedSignalPos](#pb_getProbeOccupiedSignalPos)                     | Gets the probed occupied signal track position.           |
-| [getProbeOccupiedSignalAligned](#pb_getProbeOccupiedSignalAligned)             | Gets whether the probed occupied signal is aligned.       |
-| [getProbeOccupiedSignalBidirectional](#pb_getProbeOccupiedSignalBidirectional) | Gets whether the probed occupied signal is bidirectional. |
-| [getProbeOccupiedSignalForced](#pb_getProbeOccupiedSignalForced)               | Gets whether the probed occupied signal is forced red.    |
-| [getProbeDiscontinuityDistance](#pb_getProbeDiscontinuityDistance)             | Gets the probed track discontinuity distance.             |
+| Name                                                                           | Description                                                   |
+| -                                                                              | -                                                             |
+| [isPhysicsEnabled](#pb_isPhysicsEnabled)                                       | Gets whether physics behavior is enabled.                     |
+| [setPhysicsEnabled](#pb_setPhysicsEnabled)                                     | Sets whether physics behavior is enabled.                     |
+| [allowsYawOffset](#pb_allowsYawOffset)                                         | Gets whether yaw offset is allowed.                           |
+| [setAllowYawOffset](#pb_setAllowYawOffset)                                     | Sets whether yaw offset is allowed.                           |
+| [allowsPitchOffset](#pb_allowsPitchOffset)                                     | Gets whether pitch offset is allowed.                         |
+| [setAllowPitchOffset](#pb_setAllowPitchOffset)                                 | Sets whether pitch offset is allowed.                         |
+| [allowsVerticalOffset](#pb_allowsVerticalOffset)                               | Gets whether vertical offset is allowed.                      |
+| [setAllowVerticalOffset](#pb_setAllowVerticalOffset)                           | Sets whether vertical offset is allowed.                      |
+| [allowsLateralOffset](#pb_allowsLateralOffset)                                 | Gets whether lateral offset is allowed.                       |
+| [setAllowLateralOffset](#pb_setAllowLateralOffset)                             | Sets whether lateral offset is allowed.                       |
+| [allowsVerticalMovement](#pb_allowsVerticalMovement)                           | Gets whether vertical movement is allowed.                    |
+| [setAllowVerticalMovement](#pb_setAllowVerticalMovement)                       | Sets whether vertical movement is allowed.                    |
+| [getAxleOffset](#pb_getAxleOffset)                                             | Gets the vertical axle offset.                                |
+| [setAxleOffset](#pb_setAxleOffset)                                             | Sets the vertical axle offset.                                |
+| [getMaxStress](#pb_getMaxStress)                                               | Gets the maximum stress impact.                               |
+| [setMaxStress](#pb_setMaxStress)                                               | Sets the maximum stress impact.                               |
+| [getTiltStrength](#pb_getTiltStrength)                                         | Gets the tilt strength.                                       |
+| [setTiltStrength](#pb_setTiltStrength)                                         | Sets the tilt strength.                                       |
+| [getProbeDistance](#pb_getProbeDistance)                                       | Gets the probe distance.                                      |
+| [setProbeDistance](#pb_setProbeDistance)                                       | Sets the probe distance.                                      |
+| [getControlMode](#pb_getControlMode)                                           | Gets the redstone control mode.                               |
+| [setControlMode](#pb_setControlMode)                                           | Sets the redstone control mode.                               |
+| [getBrakeStrength](#pb_getBrakeStrength)                                       | Gets the brake strength.                                      |
+| [getGroupBrakeStrength](#pb_getGroupBrakeStrength)                             | Gets the brake strength of the bogie group.                   |
+| [hasBrakeStrengthOverride](#pb_hasBrakeStrengthOverride)                       | Gets whether a brake strength override is set.                |
+| [setBrakeStrengthOverride](#pb_setBrakeStrengthOverride)                       | Sets the brake strength override.                             |
+| [disableBrakeStrengthOverride](#pb_disableBrakeStrengthOverride)               | Disables the brake strength override.                         |
+| [getSteerValue](#pb_getSteerValue)                                             | Gets the steer value.                                         |
+| [getGroupSteerValue](#pb_getGroupSteerValue)                                   | Gets the steer value of the bogie group.                      |
+| [hasSteerValueOverride](#pb_hasSteerValueOverride)                             | Gets whether a steer value override is set.                   |
+| [setSteerValueOverride](#pb_setSteerValueOverride)                             | Sets the steer value override.                                |
+| [disableSteerValueOverride](#pb_disableSteerValueOverride)                     | Disables the steer value override.                            |
+| [getStressMultiplier](#pb_getStressMultiplier)                                 | Gets the stress multiplier.                                   |
+| [hasStressMultiplierOverride](#pb_hasStressMultiplierOverride)                 | Gets whether a stress multiplier override is set.             |
+| [setStressMultiplierOverride](#pb_setStressMultiplierOverride)                 | Sets the stress multiplier override.                          |
+| [disableStressMultiplierOverride](#pb_disableStressMultiplierOverride)         | Disables the stress multiplier override.                      |
+| [hasTrack](#pb_hasTrack)                                                       | Gets whether a track is present.                              |
+| [isDerailed](#pb_isDerailed)                                                   | Gets whether a track is absent.                               |
+| [getLateralCurvature](#pb_getLateralCurvature)                                 | Gets the unsigned lateral curvature of the track.             |
+| [getVerticalCurvature](#pb_getVerticalCurvature)                               | Gets the signed vertical curvature of the track.              |
+| [getTrackPos](#pb_getTrackPos)                                                 | Gets the track position.                                      |
+| [getTrackDir](#pb_getTrackDir)                                                 | Gets the track direction.                                     |
+| [getTrackVert](#pb_getTrackVert)                                               | Gets the track normal.                                        |
+| [getProbeData](#pb_getProbeData)                                               | Gets the complete probe data.                                 |
+| [getProbeStationDistance](#pb_getProbeStationDistance)                         | Gets the probed station distance.                             |
+| [getProbeStationName](#pb_getProbeStationName)                                 | Gets the probed station name.                                 |
+| [getProbeStationId](#pb_getProbeStationId)                                     | Gets the probed station UUID.                                 |
+| [getProbeStationPos](#pb_getProbeStationPos)                                   | Gets the probed station track position.                       |
+| [getProbeStationBlockPos](#pb_getProbeStationBlockPos)                         | Gets the probed station block position.                       |
+| [getProbeStationPowered](#pb_getProbeStationPowered)                           | Gets whether the probed station is powered.                   |
+| [getProbeSignalDistance](#pb_getProbeSignalDistance)                           | Gets the probed signal distance.                              |
+| [getProbeSignalNames](#pb_getProbeSignalNames)                                 | Gets the probed signal names.                                 |
+| [getProbeSignalPos](#pb_getProbeSignalPos)                                     | Gets the probed signal track position.                        |
+| [getProbeSignalAligned](#pb_getProbeSignalAligned)                             | Gets whether the probed signal is aligned.                    |
+| [getProbeSignalBidirectional](#pb_getProbeSignalBidirectional)                 | Gets whether the probed signal is bidirectional.              |
+| [getProbeOccupiedSignalDistance](#pb_getProbeOccupiedSignalDistance)           | Gets the probed occupied signal distance.                     |
+| [getProbeOccupiedSignalNames](#pb_getProbeOccupiedSignalNames)                 | Gets the probed occupied signal names.                        |
+| [getProbeOccupiedSignalPos](#pb_getProbeOccupiedSignalPos)                     | Gets the probed occupied signal track position.               |
+| [getProbeOccupiedSignalAligned](#pb_getProbeOccupiedSignalAligned)             | Gets whether the probed occupied signal is aligned.           |
+| [getProbeOccupiedSignalBidirectional](#pb_getProbeOccupiedSignalBidirectional) | Gets whether the probed occupied signal is bidirectional.     |
+| [getProbeOccupiedSignalForced](#pb_getProbeOccupiedSignalForced)               | Gets whether the probed occupied signal is forced red.        |
+| [getProbeOppositeSignalDistance](#pb_getProbeOppositeSignalDistance)           | Gets the probed opposite signal distance.                     |
+| [getProbeOppositeSignalNames](#pb_getProbeOppositeSignalNames)                 | Gets the probed opposite signal names.                        |
+| [getProbeOppositeSignalPos](#pb_getProbeOppositeSignalPos)                     | Gets the probed opposite signal track position.               |
+| [getProbeDiscontinuityDistance](#pb_getProbeDiscontinuityDistance)             | Gets the probed track discontinuity distance.                 |
+| [getProbeDiscontinuityPos](#pb_getProbeDiscontinuityPos)                       | Gets the probed track discontinuity track position.           |
+| [getProbeDiscontinuityPortal](#pb_getProbeDiscontinuityPortal)                 | Gets the whether the probed track discontinuity is a portal.  |
 
 ---
 
@@ -599,9 +605,24 @@ Gets the track normal.
 
 ---
 
+### `getProbeData`<a name="pb_getProbeData"></a>
+
+`getProbeData(front: boolean) -> probeData: table<string, any>[]`
+
+Gets the complete probe data.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+
+- `probeData: table<string, any>[]` - The complete probe data as a list of tables, including all probed track points.
+
+---
+
 ### `getProbeStationDistance`<a name="pb_getProbeStationDistance"></a>
 
-`getProbeStationDistance(front: boolean) -> distance: number`
+`getProbeStationDistance(front: boolean) -> distance?: number`
 
 Gets the probed station distance.
 
@@ -609,7 +630,7 @@ Gets the probed station distance.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `distance: number` - The probed station distance, or `-1` if a station is not found.
+- `distance?: number` - The probed station distance, or `nil` if a station is not found.
 
 ---
 
@@ -623,7 +644,7 @@ Gets the probed station name.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `name: string` - The probed station name, or `nil` if a station is not found.
+- `name?: string` - The probed station name, or `nil` if a station is not found.
 
 ---
 
@@ -637,7 +658,7 @@ Gets the probed station UUID.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `uuid: string` - The probed station UUID, or `nil` if a station is not found.
+- `uuid?: string` - The probed station UUID, or `nil` if a station is not found.
 
 ---
 
@@ -677,7 +698,7 @@ Gets the probed station block position.
 
 ### `getProbeStationPowered`<a name="pb_getProbeStationPowered"></a>
 
-`getProbeStationPowered(front: boolean) -> powered: boolean`
+`getProbeStationPowered(front: boolean) -> powered?: boolean`
 
 Gets whether the probed station is powered.
 
@@ -685,13 +706,13 @@ Gets whether the probed station is powered.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `powered: boolean` - Whether the probed station is powered, or `false` if a station is not found.
+- `powered?: boolean` - Whether the probed station is powered, or `nil` if a station is not found.
 
 ---
 
 ### `getProbeSignalDistance`<a name="pb_getProbeSignalDistance"></a>
 
-`getProbeSignalDistance(front: boolean) -> distance: number`
+`getProbeSignalDistance(front: boolean) -> distance?: number`
 
 Gets the probed signal distance.
 
@@ -699,13 +720,13 @@ Gets the probed signal distance.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `distance: number` - The probed signal distance, or `-1` if a signal is not found.
+- `distance?: number` - The probed signal distance, or `nil` if a signal is not found.
 
 ---
 
 ### `getProbeSignalNames`<a name="pb_getProbeSignalNames"></a>
 
-`getProbeSignalNames(front: boolean) -> names: string[]`
+`getProbeSignalNames(front: boolean) -> names?: string[]`
 
 Gets the probed signal names.
 
@@ -713,7 +734,7 @@ Gets the probed signal names.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `names: string[]` - The probed signal names, or an empty list if a signal is not found.
+- `names?: string[]` - The probed signal names, or `nil` if a signal is not found.
 
 ---
 
@@ -736,7 +757,7 @@ Gets the probed signal track position.
 
 ### `getProbeSignalAligned`<a name="pb_getProbeSignalAligned"></a>
 
-`getProbeSignalAligned(front: boolean) -> aligned: boolean`
+`getProbeSignalAligned(front: boolean) -> aligned?: boolean`
 
 Gets whether the probed signal is aligned.
 
@@ -744,13 +765,13 @@ Gets whether the probed signal is aligned.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `aligned: boolean` - Whether the probed signal is aligned with the bogie, or `false` if a signal is not found.
+- `aligned?: boolean` - Whether the probed signal is aligned with the bogie, or `nil` if a signal is not found.
 
 ---
 
 ### `getProbeSignalBidirectional`<a name="pb_getProbeSignalBidirectional"></a>
 
-`getProbeSignalBidirectional(front: boolean) -> bidirectional: boolean`
+`getProbeSignalBidirectional(front: boolean) -> bidirectional?: boolean`
 
 Gets whether the probed signal is bidirectional.
 
@@ -758,13 +779,13 @@ Gets whether the probed signal is bidirectional.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `bidirectional: boolean` - Whether the probed signal is bidirectional, or `false` if a signal is not found.
+- `bidirectional?: boolean` - Whether the probed signal is bidirectional, or `nil` if a signal is not found.
 
 ---
 
 ### `getProbeOccupiedSignalDistance`<a name="pb_getProbeOccupiedSignalDistance"></a>
 
-`getProbeOccupiedSignalDistance(front: boolean) -> distance: number`
+`getProbeOccupiedSignalDistance(front: boolean) -> distance?: number`
 
 Gets the probed occupied signal distance.
 
@@ -772,13 +793,13 @@ Gets the probed occupied signal distance.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `distance: number` - The probed occupied signal distance, or `-1` if an occupied signal is not found.
+- `distance?: number` - The probed occupied signal distance, or `nil` if an occupied signal is not found.
 
 ---
 
 ### `getProbeOccupiedSignalNames`<a name="pb_getProbeOccupiedSignalNames"></a>
 
-`getProbeOccupiedSignalNames(front: boolean) -> names: string[]`
+`getProbeOccupiedSignalNames(front: boolean) -> names?: string[]`
 
 Gets the probed occupied signal names.
 
@@ -786,7 +807,7 @@ Gets the probed occupied signal names.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `names: string[]` - The probed occupied signal names, or an empty list if an occupied signal is not found.
+- `names?: string[]` - The probed occupied signal names, or `nil` if an occupied signal is not found.
 
 ---
 
@@ -809,7 +830,7 @@ Gets the probed occupied signal track position.
 
 ### `getProbeOccupiedSignalAligned`<a name="pb_getProbeOccupiedSignalAligned"></a>
 
-`getProbeOccupiedSignalAligned(front: boolean) -> aligned: boolean`
+`getProbeOccupiedSignalAligned(front: boolean) -> aligned?: boolean`
 
 Gets whether the probed occupied signal is aligned.
 
@@ -817,13 +838,13 @@ Gets whether the probed occupied signal is aligned.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `aligned: boolean` - Whether the probed occupied signal is aligned with the bogie, or `false` if an occupied signal is not found.
+- `aligned?: boolean` - Whether the probed occupied signal is aligned with the bogie, or `nil` if an occupied signal is not found.
 
 ---
 
 ### `getProbeOccupiedSignalBidirectional`<a name="pb_getProbeOccupiedSignalBidirectional"></a>
 
-`getProbeOccupiedSignalBidirectional(front: boolean) -> bidirectional: boolean`
+`getProbeOccupiedSignalBidirectional(front: boolean) -> bidirectional?: boolean`
 
 Gets whether the probed occupied signal is bidirectional.
 
@@ -831,13 +852,13 @@ Gets whether the probed occupied signal is bidirectional.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `bidirectional: boolean` - Whether the probed occupied signal is bidirectional, or `false` if an occupied signal is not found.
+- `bidirectional?: boolean` - Whether the probed occupied signal is bidirectional, or `nil` if an occupied signal is not found.
 
 ---
 
 ### `getProbeOccupiedSignalForced`<a name="pb_getProbeOccupiedSignalForced"></a>
 
-`getProbeOccupiedSignalForced(front: boolean) -> forced: boolean`
+`getProbeOccupiedSignalForced(front: boolean) -> forced?: boolean`
 
 Gets whether the probed occupied signal is forced red.
 
@@ -845,13 +866,58 @@ Gets whether the probed occupied signal is forced red.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `forced: boolean` - Whether the probed occupied signal is forced red, or `false` if an occupied signal is not found.
+- `forced?: boolean` - Whether the probed occupied signal is forced red, or `nil` if an occupied signal is not found.
+
+---
+
+### `getProbeOppositeSignalDistance`<a name="pb_getProbeOppositeSignalDistance"></a>
+
+`getProbeOppositeSignalDistance(front: boolean) -> distance?: number`
+
+Gets the probed opposite signal distance.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+- `distance?: number` - The probed opposite signal distance, or `nil` if an opposite signal is not found.
+
+---
+
+### `getProbeOppositeSignalNames`<a name="pb_getProbeOppositeSignalNames"></a>
+
+`getProbeOppositeSignalNames(front: boolean) -> names?: string[]`
+
+Gets the probed opposite signal names.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+- `names?: string[]` - The probed opposite signal names, or `nil` if an opposite signal is not found.
+
+---
+
+### `getProbeOppositeSignalPos`<a name="pb_getProbeOppositeSignalPos"></a>
+
+`getProbeOppositeSignalPos(front: boolean) -> (x: number, y: number, z: number) | nil`
+
+Gets the probed opposite signal track position.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+- `x: number` - The x component of the opposite signal track position.
+- `y: number` - The y component of the opposite signal track position.
+- `z: number` - The z component of the opposite signal track position.
+- `nil` - If an opposite signal is not found.
 
 ---
 
 ### `getProbeDiscontinuityDistance`<a name="pb_getProbeDiscontinuityDistance"></a>
 
-`getProbeDiscontinuityDistance(front: boolean) -> distance: number`
+`getProbeDiscontinuityDistance(front: boolean) -> distance?: number`
 
 Gets the probed track discontinuity distance.
 
@@ -859,7 +925,38 @@ Gets the probed track discontinuity distance.
 - `front: boolean` - The axle to get the probe data.
 
 **Returns**
-- `distance: number` - The probed track discontinuity distance, or `-1` if a track discontinuity is not found.
+- `distance?: number` - The probed track discontinuity distance, or `nil` if a track discontinuity is not found.
+
+---
+
+### `getProbeDiscontinuityPos`<a name="pb_getProbeDiscontinuityPos"></a>
+
+`getProbeDiscontinuityPos(front: boolean) -> (x: number, y: number, z: number) | nil`
+
+Gets the probed track discontinuity track position.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+- `x: number` - The x component of the track discontinuity track position.
+- `y: number` - The y component of the track discontinuity track position.
+- `z: number` - The z component of the track discontinuity track position.
+- `nil` - If a track discontinuity is not found.
+
+---
+
+### `getProbeDiscontinuityPortal`<a name="pb_getProbeDiscontinuityPortal"></a>
+
+`getProbeDiscontinuityPortal(front: boolean) -> portal?: boolean`
+
+Gets the whether the probed track discontinuity is a portal.
+
+**Parameters**
+- `front: boolean` - The axle to get the probe data.
+
+**Returns**
+- `forced?: boolean` - Whether the probed track discontinuity is a portal, or `nil` if a track discontinuity is not found.
 
 # Bogie Probe Reader<a name="pr"></a>
 
